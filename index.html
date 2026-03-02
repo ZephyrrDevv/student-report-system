@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Report System</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background-color: #f4f6f9;
+        display: flex;
+        justify-content: center;
+        padding: 40px;
+      }
+
+      .container {
+        background: white;
+        width: 500px;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .input-section {
+        display: flex;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+
+      .input-section input {
+        flex: 1;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+      }
+
+      .input-section button {
+        padding: 10px 15px;
+        border: none;
+        border-radius: 8px;
+        background-color: #4caf50;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .input-section button:hover {
+        background-color: #45a049;
+      }
+
+      .students-section,
+      .report-section {
+        margin-top: 20px;
+      }
+
+      ul {
+        list-style: none;
+        margin-top: 10px;
+      }
+
+      li {
+        padding: 8px;
+        background: #f1f1f1;
+        margin-bottom: 6px;
+        border-radius: 6px;
+      }
+
+      .report-section p {
+        margin: 6px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Report System</h1>
+
+      <!-- Input Section -->
+      <div class="input-section">
+        <input type="text" id="studentName" placeholder="Enter student name" />
+        <input type="number" id="studentScore" placeholder="Enter score" />
+        <button id="addStudentBtn">Add Student</button>
+      </div>
+
+      <!-- Student List -->
+      <div class="students-section">
+        <h2>All Students</h2>
+        <ol id="studentList"></ol>
+      </div>
+
+      <!-- Report Section -->
+      <div class="report-section">
+        <h2>Report</h2>
+        <p>Total Passed: <span id="passedCount">0</span></p>
+        <p>Total Failed: <span id="failedCount">0</span></p>
+        <p>Highest Score: <span id="highestScore">-</span></p>
+        <p>Lowest Score: <span id="lowestScore">-</span></p>
+
+        <h3>Failed Students</h3>
+        <ol id="failedList"></ol>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
